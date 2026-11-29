@@ -1174,7 +1174,7 @@
     <div class="checklist-progress" style="margin-top:12px;">
       <div class="progress-label" id="progress-label">Limpeza do dia</div>
       <div class="progress-bar-track"><div class="progress-bar-fill" id="progress-fill" style="width:0%"></div></div>
-      <div class="progress-count" id="progress-count">0 de 12 tarefas concluídas</div>
+      <div class="progress-count" id="progress-count">0 de 13 tarefas concluídas</div>
       <button class="reset-btn" onclick="resetChecklist()">↺ Reiniciar checklist</button>
     </div>
 
@@ -1206,11 +1206,15 @@
       </div>
       <div class="check-item" onclick="toggleCheck(this)" data-id="c6">
         <div class="check-box"><div class="check-box-inner">✓</div></div>
-        <div class="check-text">Dosar 18g na cesta (teste da moeda ok)</div>
+        <div class="check-text">Dosar 18g na cesta (teste da moeda feito com o puck screen)</div>
       </div>
       <div class="check-item" onclick="toggleCheck(this)" data-id="c7">
         <div class="check-box"><div class="check-box-inner">✓</div></div>
         <div class="check-text">Distribuir e tampar (pressão firme e perpendicular)</div>
+      </div>
+      <div class="check-item" onclick="toggleCheck(this)" data-id="c13">
+        <div class="check-box"><div class="check-box-inner">✓</div></div>
+        <div class="check-text">Puck screen por cima do café tampado (lado liso para cima)</div>
       </div>
       <div class="check-item" onclick="toggleCheck(this)" data-id="c8">
         <div class="check-box"><div class="check-box-inner">✓</div></div>
@@ -1226,7 +1230,7 @@
       </div>
       <div class="check-item" onclick="toggleCheck(this)" data-id="c10">
         <div class="check-box"><div class="check-box-inner">✓</div></div>
-        <div class="check-text">Enxaguar portafiltro e cesta + 2–3s de água pelo grupo</div>
+        <div class="check-text">Enxaguar o puck screen dos dois lados, portafiltro e cesta + 2–3s de água pelo grupo</div>
       </div>
       <div class="check-item" onclick="toggleCheck(this)" data-id="c11">
         <div class="check-box"><div class="check-box-inner">✓</div></div>
@@ -1234,7 +1238,7 @@
       </div>
       <div class="check-item" onclick="toggleCheck(this)" data-id="c12">
         <div class="check-box"><div class="check-box-inner">✓</div></div>
-        <div class="check-text">Esvaziar bandeja de gotejamento</div>
+        <div class="check-text">Fim do dia: esvaziar a bandeja e deixar o puck screen secando fora do portafiltro</div>
       </div>
     </div>
   </div>
@@ -1563,7 +1567,8 @@ const chapterData = {
           <tr><td><b>Moedor HiBREW G7</b></td><td>Mós cônicas de aço inox 420 — 48 posições, dosagem por tempo (0,1s) e suporte para moer direto no portafiltro (selecionar 58mm)</td></tr>
           <tr><td><b>Portafiltro 58mm</b></td><td>Latão cromado, bico duplo — padrão profissional, aceita cestas e acessórios de mercado</td></tr>
           <tr><td><b>Cestas na caixa</b></td><td>Simples (~7g), dupla (~14g) e <b>pressurizada</b> (também aceita sachê ESE)</td></tr>
-          <tr><td><b>Cesta 18g (recomendada)</b></td><td>Para a tua dose de 18g, uma cesta de precisão 18g (tipo IMS / VST / Gaggia "commercial") — a dupla de fábrica é pequena para 18g</td></tr>
+          <tr><td><b>Cesta 18–20g (recomendada)</b></td><td>Para 18g + puck screen, uma cesta de precisão 18g ou 20g (tipo IMS / VST) — a dupla de fábrica (~14g) é pequena para essa combinação</td></tr>
+          <tr><td><b>Puck screen 58mm</b></td><td>Tela metálica sobre o café: espalha a água, protege a ducha da borra e deixa a extração mais uniforme. Lado liso para cima (se tiver lados diferentes)</td></tr>
           <tr><td><b>Tamper</b></td><td>Vem um de plástico 58mm — vale trocar por um de metal 58mm (ou 58,5mm)</td></tr>
           <tr><td><b>Cesta cega / disco de silicone</b></td><td>Para backflush — normalmente <b>não</b> vem na caixa; custa pouco</td></tr>
           <tr><td><b>Reservatório</b></td><td>~2,1L, removível por cima — use água filtrada</td></tr>
@@ -1573,7 +1578,7 @@ const chapterData = {
         <div class="d-section-title">Tipos de Cesta</div>
         <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Pressurizada:</b> Parede dupla — facilita a crema, menos exigente com a moagem. Vem na caixa.</div></div>
         <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Não-pressurizada:</b> Fundo aberto — revela o sabor real, exige moagem precisa. É a padrão deste manual.</div></div>
-        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Teste da moeda (headspace):</b> com 18g tampados, encaixe e desencaixe o portafiltro com uma moeda sobre o disco. Se a moeda marcar fundo o café, a cesta está cheia demais — use uma cesta de 18g ou reduza a dose.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Teste da moeda (headspace):</b> com 18g tampados <b>e o puck screen por cima</b>, coloque uma moeda sobre ele, encaixe e desencaixe o portafiltro. Se a moeda deixar marca funda no puck screen/café, a cesta está cheia demais — use uma cesta de 18–20g ou reduza para ~17g. O puck screen ocupa ~1,5–2mm: <b>sempre teste com ele</b>.</div></div>
         <div class="callout info"><b>Válvula de 3 vias:</b> ao desligar o interruptor de café, a solenoide alivia a pressão do disco para a bandeja (o "tchss"). Resultado: borra mais seca, portafiltro sai na hora sem espirro, e o <b>backflush é possível</b> (ver Capítulo 9).</div>
         <div class="callout tip">Use <b>água filtrada ou mineral</b> sempre. O calcário é o maior inimigo da máquina e o número 1 que reduz a vida útil.</div>
       </div>
@@ -1709,7 +1714,7 @@ const chapterData = {
         <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text"><b>MOER:</b> Moa fresco na posição calibrada (5–10 no G7).</div></div>
         <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text"><b>DOSAR:</b> 18g na cesta. Distribuir com WDT (agulhas) ou nivelar com o dedo.</div></div>
         <div class="d-step"><div class="d-step-num">4</div><div class="d-step-text"><b>DISTRIBUIR:</b> Bater suavemente na palma para distribuir uniformemente.</div></div>
-        <div class="d-step"><div class="d-step-num">5</div><div class="d-step-text"><b>TAMPAR:</b> Perpendicular, ~15kg de pressão, leve giro no final.</div></div>
+        <div class="d-step"><div class="d-step-num">5</div><div class="d-step-text"><b>TAMPAR + PUCK SCREEN:</b> Perpendicular, ~15kg de pressão, sem girar no final. Coloque o puck screen centralizado por cima.</div></div>
         <div class="d-step"><div class="d-step-num">6</div><div class="d-step-text"><b>SURF + ENCAIXAR:</b> Purgue 3–5s até a luz "pronto" apagar. Limpe a borda da cesta, trave o portafiltro, balança zerada. Espere a luz acender e conte ~20–30s (torra média).</div></div>
         <div class="d-step"><div class="d-step-num">7</div><div class="d-step-text"><b>PRÉ-INFUNDIR + EXTRAIR:</b> Abra a manopla de vapor, ligue o café e dispare o timer. Na 1ª gota (~5–8s) feche a manopla. Pare no peso-alvo: 18g → 36–40g, em ~30–35s no total.</div></div>
         <div class="d-step"><div class="d-step-num">8</div><div class="d-step-text"><b>SERVIR:</b> Imediatamente. Graças à válvula de 3 vias, já pode destravar o portafiltro na hora — a borra sai seca.</div></div>
@@ -1760,13 +1765,16 @@ const chapterData = {
         <div class="d-body">Limpeza regular é o que mais prolonga a vida útil do setup. A regra de ouro: resíduo de café e leite se limpam <b>na hora</b>; o resto segue o calendário.</div>
         <table class="d-table" style="margin-top:10px">
           <tr><th>Quando</th><th>O que fazer</th></tr>
-          <tr><td><b>Após cada café</b></td><td>Bater a borra, enxaguar portafiltro e cesta, passar água pelo grupo (2–3s sem portafiltro)</td></tr>
+          <tr><td><b>Após cada café</b></td><td>Bater a borra, <b>enxaguar o puck screen</b> dos dois lados sob água corrente, enxaguar portafiltro e cesta, passar água pelo grupo (2–3s sem portafiltro)</td></tr>
           <tr><td><b>Após cada leite</b></td><td>Pano úmido na lança + purga de 1–2s <b>imediatamente</b>; reabastecer a caldeira pela lança</td></tr>
-          <tr><td><b>Diário (fim do dia)</b></td><td>Esvaziar e enxaguar a bandeja; trocar a água do reservatório; escovar a borracha do grupo</td></tr>
-          <tr><td><b>Semanal</b></td><td><b>Backflush só com água</b>; lavar reservatório, bandeja e cestas com detergente neutro</td></tr>
-          <tr><td><b>Mensal</b></td><td><b>Backflush com detergente</b>; molho de portafiltro e cestas; tirar e limpar a ducha do grupo; limpar as mós do G7</td></tr>
+          <tr><td><b>Diário (fim do dia)</b></td><td>Esvaziar e enxaguar a bandeja; trocar a água do reservatório; deixar o <b>puck screen secando</b> fora do portafiltro</td></tr>
+          <tr><td><b>Semanal</b></td><td><b>Backflush só com água</b> (sem o puck screen); escova na borracha do grupo; lavar reservatório, bandeja e cestas com detergente neutro</td></tr>
+          <tr><td><b>A cada 2–4 semanas</b></td><td><b>Backflush com detergente</b>; molho de portafiltro, cestas e <b>puck screen</b> na mesma solução</td></tr>
+          <tr><td><b>Mensal</b></td><td>Limpar as mós do G7; <b>inspecionar</b> a ducha do grupo (só olhar — com puck screen ela quase não suja)</td></tr>
+          <tr><td><b>A cada 2–3 meses</b></td><td>Desmontar e limpar a ducha e o difusor do grupo</td></tr>
           <tr><td><b>A cada 2 meses</b></td><td>Descalcificação (recomendação da Gaggia — com água filtrada/branda dá para esticar para 3–4 meses)</td></tr>
           <tr><td><b>12–18 meses</b></td><td>Trocar a borracha (gaxeta) do grupo se estiver endurecida ou vazando</td></tr>
+          <tr><td><b>Quando entortar ou entupir</b></td><td>Trocar o puck screen (os de malha metálica duram anos)</td></tr>
         </table>
         <div class="callout tip">Nada de máquina de lavar louça: portafiltro, cestas e tamper são <b>só água quente + detergente neutro</b>. Produtos abrasivos arranham e deixam resíduo de sabor.</div>
       </div>
@@ -1777,7 +1785,7 @@ const chapterData = {
       </div>
       <div class="d-section">
         <div class="d-section-title">Backflush Semanal (só água)</div>
-        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Máquina quente. Cesta cega (ou disco de silicone na cesta) no portafiltro, trave no grupo.</div></div>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Máquina quente. <b>Tire o puck screen.</b> Cesta cega (ou disco de silicone na cesta) no portafiltro, trave no grupo.</div></div>
         <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Ligue o interruptor de café por <b>~10s</b>, desligue. Ouça o "tchss" e veja a água suja sair na bandeja.</div></div>
         <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Pause ~10s. Repita <b>5 vezes</b>.</div></div>
         <div class="d-step"><div class="d-step-num">4</div><div class="d-step-text">Retire o portafiltro, enxágue e passe 5s de água pelo grupo.</div></div>
@@ -1789,7 +1797,7 @@ const chapterData = {
         <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Retire o portafiltro, enxágue a cesta e a borracha do grupo.</div></div>
         <div class="d-step"><div class="d-step-num">4</div><div class="d-step-text"><b>Enxágue:</b> mais 5–10 ciclos de 10s só com água, até a água da bandeja sair limpa e sem espuma.</div></div>
         <div class="d-step"><div class="d-step-num">5</div><div class="d-step-text">Faça um espresso de descarte.</div></div>
-        <div class="callout tip">Na mesma solução (água quente + 1 colher de chá do pó), deixe portafiltro e cestas de molho 15–20 min — <b>sem</b> mergulhar o cabo.</div>
+        <div class="callout tip">Na mesma solução (água quente + 1 colher de chá do pó), deixe portafiltro, cestas e o <b>puck screen</b> de molho 15–20 min — <b>sem</b> mergulhar o cabo. Escove o puck screen com uma escova macia e enxágue bem.</div>
         <div class="callout warn">Detergente tira <b>óleo de café</b>; descalcificante tira <b>calcário</b>. Não troque um pelo outro.</div>
       </div>
       <div class="d-section">
@@ -1816,8 +1824,24 @@ const chapterData = {
       <div class="d-section">
         <div class="d-section-title">Ducha e Borracha do Grupo</div>
         <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Semanal:</b> escova de grupo (cerdas em ângulo) na borracha e na ducha, com a máquina quente e água correndo 2–3s.</div></div>
-        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Mensal:</b> com a máquina <b>fria e desligada</b>, solte o parafuso central da ducha, tire a ducha e o difusor, escove e deixe de molho na solução de detergente. Na remontagem, não aperte demais o parafuso.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>A cada 2–3 meses</b> (com puck screen; sem ele seria mensal): com a máquina <b>fria e desligada</b>, solte o parafuso central da ducha, tire a ducha e o difusor, escove e deixe de molho na solução de detergente. Na remontagem, não aperte demais o parafuso.</div></div>
         <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Sinal de troca da borracha:</b> o portafiltro trava cada vez mais para a direita ou vaza água pela lateral. A gaxeta da Classic é padrão e barata.</div></div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Puck Screen</div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Após cada café:</b> enxágue os dois lados sob água corrente — o óleo fica nos microfuros.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Fim do dia:</b> deixe secar fora do portafiltro (não guarde molhado dentro da cesta).</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>A cada 2–4 semanas:</b> molho na solução de detergente junto com o backflush + escova macia.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Backflush:</b> sempre <b>sem</b> o puck screen.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Grudou no grupo?</b> Às vezes ele sai preso na ducha ao destravar (sucção). Puxe o portafiltro devagar e segure o puck screen antes que caia na bandeja quente.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Trocar:</b> se entortar, perder a planura ou continuar com furos tapados depois do molho.</div></div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Sinais de Que a Manutenção Atrasou</div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Água marrom no backflush só com água</b> → hora do backflush com detergente.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Gosto amargo/rançoso com grão fresco</b> → puck screen ou ducha sujos.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Fluxo fraco no grupo ou vapor fraco</b> → hora de descalcificar.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Água pela lateral do portafiltro</b> → borracha do grupo gasta (ou cesta cheia demais — refaça o teste da moeda).</div></div>
       </div>
       <div class="d-section">
         <div class="d-section-title">Limpeza do Moedor HiBREW G7</div>
@@ -1844,7 +1868,7 @@ const chapterData = {
         <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Máquina no ponto do surf (Capítulo 2). Portafiltro com 18g encaixado, balança zerada, <b>jarro ou copo sob a lança</b>.</div></div>
         <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Abra a manopla de vapor <b>meia volta a uma volta</b> (interruptor de vapor <b>desligado</b>).</div></div>
         <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Ligue o interruptor de café e dispare o timer. Sai água pela lança e o disco vai sendo molhado.</div></div>
-        <div class="d-step"><div class="d-step-num">4</div><div class="d-step-text">Quando aparecerem as <b>primeiras gotas no fundo da cesta</b> / no bico (normalmente <b>5–8s</b> com 18g), <b>feche a manopla rápido</b>. A pressão total entra.</div></div>
+        <div class="d-step"><div class="d-step-num">4</div><div class="d-step-text">Quando aparecerem as <b>primeiras gotas no fundo da cesta</b> / no bico (normalmente <b>5–8s</b> com 18g; com puck screen pode levar 1–2s a mais), <b>feche a manopla rápido</b>. Guie-se pela gota, não pelo relógio. A pressão total entra.</div></div>
         <div class="d-step"><div class="d-step-num">5</div><div class="d-step-text">Siga até o peso-alvo (18g → 36–40g). Tempo <b>total</b> (contando a pré-infusão): <b>~30–35s</b>.</div></div>
         <div class="callout warn">Com a manopla aberta, entra mais água fria na caldeira pequena — se demorar para fechar, o shot esfria. Feche logo que gotejar e, se estiver pré-infundindo sempre, extraia um pouco <b>mais cedo</b> no surf (mais perto da luz acender).</div>
         <div class="callout tip">Teste com o timer da aba <b>Pré-infusão</b>: ele marca os 8s de referência.</div>
@@ -1860,7 +1884,7 @@ const chapterData = {
         <div class="d-section-title">Receita de Partida — 18g</div>
         <table class="d-table">
           <tr><th>Parâmetro</th><th>Valor</th></tr>
-          <tr><td>Cesta</td><td>18g (ou dupla de fábrica, se passar no teste da moeda)</td></tr>
+          <tr><td>Cesta</td><td>18–20g + puck screen (ou a dupla de fábrica, se passar no teste da moeda com o puck screen)</td></tr>
           <tr><td>Moagem G7</td><td>Comece <b>1–2 pontos mais fino</b> do que sem pré-infusão</td></tr>
           <tr><td>Pré-infusão</td><td>Manopla aberta até a 1ª gota (~5–8s)</td></tr>
           <tr><td>Rendimento</td><td>36–40g (1:2 a 1:2,2)</td></tr>
