@@ -1283,7 +1283,7 @@
           <table class="d-table" style="margin:0">
             <tr><th>Posição</th><th>Moagem</th><th>Uso</th></tr>
             <tr><td><b>0–4</b></td><td>Extra fina</td><td class="warn-cell">Risco de entupir</td></tr>
-            <tr><td><b>5–10</b></td><td>Fina</td><td class="good-cell">✔ Espresso ideal</td></tr>
+            <tr><td><b>5–10</b></td><td>Fina</td><td class="good-cell">✓ Espresso ideal</td></tr>
             <tr><td><b>11–16</b></td><td>Fina-média</td><td>Espresso torra escura / pressurizada</td></tr>
             <tr><td><b>17–22</b></td><td>Média-fina</td><td>Moka / Aeropress</td></tr>
             <tr><td><b>23–30</b></td><td>Média</td><td>Coado / Drip</td></tr>
@@ -1296,7 +1296,7 @@
         <div class="calib-header"><i data-lucide="thermometer" style="width:15px;height:15px;display:inline-block;vertical-align:middle;margin-right:7px;stroke:var(--crema-light);"></i>Temperatura (Surf) e Pré-infusão — Gaggia</div>
         <div class="calib-body">
           <div class="calib-row"><span class="calib-key">Torra clara</span><span class="calib-val">0–10s após a luz · pré-inf. ~8s</span></div>
-          <div class="calib-row"><span class="calib-key">Torra média</span><span class="calib-val good">~20–30s após a luz · pré-inf. 5–8s ✔</span></div>
+          <div class="calib-row"><span class="calib-key">Torra média</span><span class="calib-val good">~20–30s após a luz · pré-inf. 5–8s ✓</span></div>
           <div class="calib-row"><span class="calib-key">Torra escura</span><span class="calib-val">~45–60s após a luz · pré-inf. 0–3s</span></div>
           <div class="callout info" style="margin-top:12px;font-size:12px;"><b>Surf:</b> purgue até a luz "pronto" apagar, espere ela acender e conte os segundos. <b>Pré-infusão:</b> manopla de vapor aberta, liga o café, fecha a manopla na 1ª gota.</div>
         </div>
@@ -1327,7 +1327,7 @@
       <div class="calib-card">
         <div class="calib-header"><i data-lucide="bar-chart" style="width:15px;height:15px;display:inline-block;vertical-align:middle;margin-right:7px;stroke:var(--crema-light);"></i>Crema — O Que Ela Revela</div>
         <div class="calib-body">
-          <div class="calib-row"><span class="calib-key">Marrom-dourada espessa</span><span class="calib-val good">✔ Perfeito</span></div>
+          <div class="calib-row"><span class="calib-key">Marrom-dourada espessa</span><span class="calib-val good">✓ Perfeito</span></div>
           <div class="calib-row"><span class="calib-key">Muito clara / fina</span><span class="calib-val warn">Subextraído</span></div>
           <div class="calib-row"><span class="calib-key">Muito escura / queimada</span><span class="calib-val warn">Sobre-extraído</span></div>
           <div class="calib-row"><span class="calib-key">Desaparece em segundos</span><span class="calib-val warn">Grão velho ou aguado</span></div>
@@ -1433,10 +1433,10 @@ function updateTimerDisplay() {
   else if (s < 20) { el.classList.add('running'); label.textContent = `Extraindo... aguardando zona ideal`; }
   else if (s <= 30) {
     el.classList.add('success');
-    label.textContent = s >= 25 ? '✔ ZONA IDEAL — pode parar!' : 'Quase lá... zona ideal em breve';
+    label.textContent = s >= 25 ? '✓ ZONA IDEAL — pode parar!' : 'Quase lá... zona ideal em breve';
   } else {
     el.classList.add('over');
-    label.textContent = '⚠ Sobre-extraído — engrossar a moagem (posição maior)';
+    label.textContent = 'Sobre-extraído — engrossar a moagem (posição maior)';
     for (let i = 25; i < 30; i++) {
       const seg = document.getElementById('z' + i);
       if (seg) { seg.className = 'timer-zone-seg late'; }
@@ -1479,8 +1479,8 @@ function updateMilkDisplay() {
   const status = document.getElementById('milk-temp-status');
   if (temp < 40) { status.textContent = 'Esquentando...'; status.style.color = 'var(--muted)'; }
   else if (temp < 60) { status.textContent = 'Aquecendo — ainda não'; status.style.color = '#FF8060'; }
-  else if (temp <= 68) { status.textContent = '✔ ZONA IDEAL — pare agora!'; status.style.color = 'var(--good)'; }
-  else { status.textContent = '⚠ QUENTE DEMAIS — parou acima de 70°C!'; status.style.color = 'var(--warn)'; }
+  else if (temp <= 68) { status.textContent = '✓ ZONA IDEAL — pare agora!'; status.style.color = 'var(--good)'; }
+  else { status.textContent = 'QUENTE DEMAIS — parou acima de 70°C!'; status.style.color = 'var(--warn)'; }
 }
 
 // ── BLOOM TIMER ──
@@ -1498,7 +1498,7 @@ function toggleBloomTimer() {
       el.textContent = `0:${bloomSeconds.toString().padStart(2,'0')}`;
       const lbl = document.getElementById('bloom-label');
       if (bloomSeconds <= 8) { lbl.textContent = 'Pré-infusão ativa...'; el.className = 'timer-time running'; }
-      else { lbl.textContent = '✔ Pré-infusão completa — iniciar extração!'; el.className = 'timer-time success'; clearInterval(bloomInterval); bloomRunning = false; document.getElementById('bloom-btn').textContent = '✔ Concluído'; }
+      else { lbl.textContent = '✓ Pré-infusão completa — iniciar extração!'; el.className = 'timer-time success'; clearInterval(bloomInterval); bloomRunning = false; document.getElementById('bloom-btn').textContent = '✓ Concluído'; }
     }, 1000);
   }
 }
@@ -1621,7 +1621,7 @@ const chapterData = {
         <table class="d-table" style="margin-top:10px">
           <tr><th>Torra</th><th>Quando extrair</th><th>Efeito</th></tr>
           <tr><td>Clara</td><td>Logo que a luz acende (0–10s)</td><td>Mais quente — puxa mais doçura e menos acidez</td></tr>
-          <tr><td><b>Média ✔</b></td><td><b>~20–30s depois da luz acender</b></td><td><b>Ponto de partida</b></td></tr>
+          <tr><td><b>Média ✓</b></td><td><b>~20–30s depois da luz acender</b></td><td><b>Ponto de partida</b></td></tr>
           <tr><td>Escura</td><td>~45–60s depois da luz acender</td><td>Mais frio — menos amargor</td></tr>
         </table>
         <div class="callout tip">O que importa é <b>repetir sempre a mesma rotina</b>. Os segundos acima são ponto de partida — ajuste pelo gosto: azedo = extraia mais cedo; amargo = espere mais.</div>
@@ -1656,7 +1656,7 @@ const chapterData = {
         <table class="d-table" style="margin-top:10px">
           <tr><th>Posição</th><th>Resultado</th><th>Uso</th></tr>
           <tr><td>0–4</td><td>Extra fina</td><td class="warn-cell">Risco de travar o fluxo (nada sai)</td></tr>
-          <tr style="background:var(--good-bg)"><td><b>5–10</b></td><td><b>Fina</b></td><td class="good-cell"><b>✔ Espresso</b></td></tr>
+          <tr style="background:var(--good-bg)"><td><b>5–10</b></td><td><b>Fina</b></td><td class="good-cell"><b>✓ Espresso</b></td></tr>
           <tr><td>11–16</td><td>Fina-média</td><td>Espresso torra escura / cesta pressurizada</td></tr>
           <tr><td>17–22</td><td>Média-fina</td><td>Moka / Aeropress</td></tr>
           <tr><td>23–30</td><td>Média</td><td>Coado / Drip</td></tr>
@@ -1699,7 +1699,7 @@ const chapterData = {
       <div class="d-section">
         <div class="d-section-title">Calibração pelo Tempo</div>
         <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Menos de 20s:</b> Moagem muito grossa → afinar (número menor)</div></div>
-        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>25–30s:</b> ✔ Perfeito — manter</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>25–30s:</b> ✓ Perfeito — manter</div></div>
         <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Mais de 35s:</b> Moagem muito fina → engrossar (número maior)</div></div>
         <div class="callout tip">Mude <b>uma posição por vez</b> e sempre teste antes de ajustar de novo. Pequenas mudanças = grande impacto.</div>
         <div class="callout warn"><b>Ao trocar de café:</b> Recalibre sempre. Cada grão e cada torra se comportam de forma diferente.</div>
@@ -1731,7 +1731,7 @@ const chapterData = {
       <div class="d-section">
         <div class="d-section-title">Boa Extração vs Ruim</div>
         <table class="d-table">
-          <tr><th></th><th>✔ Bom</th><th>✗ Problema</th></tr>
+          <tr><th></th><th>✓ Bom</th><th>✗ Problema</th></tr>
           <tr><td><b>Crema</b></td><td class="good-cell">Marrom-avelã, espessa</td><td class="warn-cell">Clara ou inexistente</td></tr>
           <tr><td><b>Sabor</b></td><td class="good-cell">Equilibrado</td><td class="warn-cell">Aguado ou amargo</td></tr>
           <tr><td><b>Tempo total</b></td><td class="good-cell">~30–35s (c/ pré-inf.)</td><td class="warn-cell">&lt;22s ou &gt;40s</td></tr>
@@ -1885,7 +1885,7 @@ const chapterData = {
         <div class="d-body" style="margin-top:8px">A E24 <b>não tem pré-infusão automática</b>. A comunidade usa dois métodos manuais:</div>
       </div>
       <div class="d-section">
-        <div class="d-section-title">Método 1 — Manopla de Vapor ✔ (o mais recomendado)</div>
+        <div class="d-section-title">Método 1 — Manopla de Vapor ✓ (o mais recomendado)</div>
         <div class="d-body">Abrir a lança durante a extração desvia parte da água: a pressão no disco fica baixa (~2–3 bar) e o café é molhado devagar, sem "pancada".</div>
         <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Máquina no ponto do surf (Capítulo 2). Portafiltro com 18g encaixado, balança zerada, <b>jarro ou copo sob a lança</b>.</div></div>
         <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Abra a manopla de vapor <b>meia volta a uma volta</b> (interruptor de vapor <b>desligado</b>).</div></div>
@@ -2140,7 +2140,7 @@ const chapterData = {
         <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Espresso quente na hora de servir.</div></div>
       </div>
       <div class="d-section">
-        <div class="d-section-title">Espresso Martini de Caramelo 🍸</div>
+        <div class="d-section-title">Espresso Martini de Caramelo</div>
         <div class="d-body">Para a parte "cocktails" da casa.</div>
         <table class="d-table">
           <tr><th>Ingrediente</th><th>Quantidade</th></tr>
@@ -2294,7 +2294,7 @@ const chapterData = {
           <tr><td><b>Tolerância a erros</b></td><td>Alta — perdoa erros</td><td>Baixa — expõe qualquer falha</td></tr>
           <tr><td><b>Ideal para</b></td><td>Iniciantes / café rápido</td><td>Quem quer qualidade real</td></tr>
           <tr><td><b>Moagem G7</b></td><td>11–16</td><td>5–10</td></tr>
-          <tr><td><b>A tua atual</b></td><td>—</td><td><span style="color:var(--good)">✔ Esta é a tua</span></td></tr>
+          <tr><td><b>A tua atual</b></td><td>—</td><td><span style="color:var(--good)">✓ Esta é a tua</span></td></tr>
         </table>
         </div>
       </div>
@@ -2323,7 +2323,7 @@ const chapterData = {
         <div class="d-section-title">Como Identificar Qual Tens Encaixada</div>
         <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Pressurizada:</b> fundo com pouquíssimos furos (às vezes 1 único furo central visível por fora) + parece ter duas camadas</div></div>
         <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Não-pressurizada:</b> fundo com muitos furos pequenos uniformes — olhando contra a luz, vês claramente todos os furos</div></div>
-        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text">Na Gaggia, a cesta com furos visíveis em todo o fundo = <b>não-pressurizada</b> ✔ (a tua padrão)</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text">Na Gaggia, a cesta com furos visíveis em todo o fundo = <b>não-pressurizada</b> ✓ (a tua padrão)</div></div>
         <div class="callout info">A Gaggia já vem com as duas, e o padrão de 58mm aceita cestas de mercado — para 18g, uma cesta de precisão de 18g (IMS/VST) é o upgrade mais útil.</div>
       </div>
       <div class="g-theme" id="tema-ratios"><i data-lucide="scale" style="width:18px;height:18px;stroke:var(--crema);"></i>Pesos, Ratios e Extração</div>
@@ -2333,7 +2333,7 @@ const chapterData = {
         <table class="d-table" style="margin-top:10px">
           <tr><th>Bebida</th><th>Ratio</th><th>Exemplo (18g)</th><th>Perfil</th></tr>
           <tr><td><b>Ristretto</b></td><td>1:1–1:1,5</td><td>18g → 18–27g</td><td>Denso, doce, intenso</td></tr>
-          <tr style="background:var(--good-bg)"><td><b>Espresso</b></td><td><b>1:2</b></td><td><b>18g → 36g</b></td><td class="good-cell">✔ Receita-âncora</td></tr>
+          <tr style="background:var(--good-bg)"><td><b>Espresso</b></td><td><b>1:2</b></td><td><b>18g → 36g</b></td><td class="good-cell">✓ Receita-âncora</td></tr>
           <tr><td><b>Lungo</b></td><td>1:3</td><td>18g → 54g</td><td>Mais suave, mais amargo</td></tr>
           <tr><td><b>Coado</b></td><td>1:15–1:17</td><td>18g → 270–306g</td><td>Leve, aromático</td></tr>
         </table>
