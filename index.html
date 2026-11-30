@@ -775,6 +775,14 @@
         </div>
         <div class="chapter-arrow">›</div>
       </div>
+      <div class="chapter-item" onclick="openChapter('xaropes')">
+        <div class="chapter-num"><i data-lucide="cup-soda" style="width:14px;height:14px;"></i></div>
+        <div class="chapter-info">
+          <div class="chapter-title">Receitas com Xarope Monin</div>
+          <div class="chapter-sub">Cartão Monin + variações: latte, macchiato, iced, mocha, martini</div>
+        </div>
+        <div class="chapter-arrow">›</div>
+      </div>
       <div class="chapter-item" onclick="openChapter(7)">
         <div class="chapter-num">7</div>
         <div class="chapter-info">
@@ -921,6 +929,7 @@
       <span class="legend-item"><span class="legend-dot dot-espuma"></span>Espuma</span>
       <span class="legend-item"><span class="legend-dot dot-agua"></span>Água</span>
     </div>
+    <div style="padding:0 16px 8px;"><div class="callout info" style="cursor:pointer;margin:0" onclick="openChapter('xaropes')"><b>Com xarope Monin:</b> doses e 15 receitas aromatizadas (latte macchiato, iced latte, mocha de avelã, espresso martini…) — toque para abrir ›</div></div>
     <div class="drinks-grid">
 
       <div class="drink-card">
@@ -1905,6 +1914,254 @@ const chapterData = {
         </table>
         <div class="callout info">Ajuste pelo gosto: <b>azedo/ralo</b> = moa mais fino ou alongue a pré-infusão; <b>amargo/seco</b> = moa mais grosso ou encurte. Torras escuras e café com mais de 3 semanas precisam de pouca ou nenhuma pré-infusão.</div>
         <div class="callout tip">Upgrades de comunidade (opcionais, sem necessidade no começo): <b>dimmer/flow control</b> na bomba ou kits como Gaggiuino dão pré-infusão programável — mas mexem na parte elétrica.</div>
+      </div>
+    `
+  },
+  xaropes: {
+    cap: 'Receitas', title: 'Receitas com Xarope Monin',
+    content: `
+      <div class="d-section">
+        <div class="d-section-title">O Kit e Como Dosar</div>
+        <div class="d-body">Kit <b>Monin Coffee Syrups Set</b>: 5 miniaturas de xarope com aromas naturais — <b>Baunilha de Madagascar</b>, <b>Caramelo</b>, <b>Gingerbread</b> (pão de especiarias), <b>Avelã</b> e <b>Crème Brûlée</b>. Adoçam e aromatizam ao mesmo tempo.</div>
+        <table class="d-table" style="margin-top:10px">
+          <tr><th>Bebida</th><th>Xarope (Monin)</th></tr>
+          <tr><td>Espresso / café coado</td><td>5–10ml</td></tr>
+          <tr><td>Cappuccino / cortado / flat white</td><td>10ml</td></tr>
+          <tr><td>Latte / latte macchiato / iced latte</td><td>20ml</td></tr>
+          <tr><td>Chocolate quente</td><td>20ml</td></tr>
+        </table>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Xarope na xícara antes</b> do espresso: o café cai em cima e mistura sozinho, e a crema fica intacta.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Nunca no jarro antes de vaporizar</b> — o açúcar queima na lança e entope o bico.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text">As doses do cartão Monin são para <b>1 espresso</b>. Com o teu duplo (18g), o café aguenta bem as mesmas doses; se ficar doce demais, reduza ~5ml.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text">Medida prática: <b>1 colher de sopa ≈ 15ml</b> · <b>1 colher de chá ≈ 5ml</b>.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text">Cada miniatura tem ~5cl (50ml): rende ~2 lattes de 20ml ou ~5 cappuccinos de 10ml. Abertos, use em 1–2 meses; não precisa de geladeira.</div></div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Latte Macchiato Aromatizado (cartão Monin)</div>
+        <div class="d-body">Em camadas: xarope no fundo, leite, e o espresso "manchando" por cima. Copo alto de vidro (~300ml).</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Xarope Monin (à escolha)</td><td><b>20ml</b></td></tr>
+          <tr><td>Leite vaporizado (60–65°C)</td><td><b>180ml</b></td></tr>
+          <tr><td>Espresso duplo (18g → 36–40g)</td><td><b>1</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Xarope no fundo do copo.</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Vaporize o leite com bastante espuma sedosa e despeje devagar sobre o xarope.</div></div>
+        <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Extraia o espresso e despeje <b>devagar, pelo meio da espuma</b> — forma as 3 camadas.</div></div>
+        <div class="callout tip"><b>Ordem na Gaggia:</b> como a caldeira é única, faça o espresso primeiro (numa jarrinha), depois o leite, e monte. O espresso aguenta ~60s.</div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Espresso Aromatizado (cartão Monin)</div>
+        <div class="d-body">O mais simples: só xarope + café. Também vale para café coado (100ml).</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Xarope Monin</td><td><b>5–10ml</b></td></tr>
+          <tr><td>Espresso duplo (18g → 36–40g) ou 100ml de coado</td><td><b>1</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Xarope na xícara pré-aquecida.</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Extraia o espresso direto em cima. Não precisa mexer.</div></div>
+        <div class="callout tip">Melhores sabores aqui: <b>avelã</b> e <b>caramelo</b>. Comece com 5ml.</div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Cappuccino Aromatizado (cartão Monin)</div>
+        <div class="d-body">Cappuccino clássico com um toque de sabor.</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Xarope Monin</td><td><b>10ml</b></td></tr>
+          <tr><td>Espresso duplo (18g → 36–40g)</td><td><b>1</b></td></tr>
+          <tr><td>Leite vaporizado (65–68°C)</td><td><b>150ml, espuma densa</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Xarope na xícara (150–180ml).</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Extraia o espresso em cima.</div></div>
+        <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Vaporize o leite e despeje — latte art à vontade.</div></div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Iced Latte Aromatizado (cartão Monin)</div>
+        <div class="d-body">Gelado e em camadas. Copo alto (~350ml).</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Gelo</td><td><b>copo cheio</b></td></tr>
+          <tr><td>Xarope Monin</td><td><b>20ml</b></td></tr>
+          <tr><td>Leite frio</td><td><b>150ml</b></td></tr>
+          <tr><td>Espresso duplo (18g → 36–40g)</td><td><b>1</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Copo cheio de gelo.</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Xarope no fundo.</div></div>
+        <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Leite frio por cima.</div></div>
+        <div class="d-step"><div class="d-step-num">4</div><div class="d-step-text">Espresso por último, devagar, sobre o leite — forma a camada escura.</div></div>
+        <div class="callout tip">Extraia o espresso numa jarrinha e deixe esfriar 30s antes de despejar — derrete menos gelo.</div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Chocolate Quente Aromatizado (cartão Monin)</div>
+        <div class="d-body">Sem café — boa opção para visitas.</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Xarope Monin</td><td><b>20ml</b></td></tr>
+          <tr><td>Chocolate quente</td><td><b>180ml</b></td></tr>
+          <tr><td>Chantilly</td><td><b>para cobrir</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Xarope no copo.</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Chocolate quente por cima (dá para aquecer o leite com chocolate na lança de vapor — limpe a lança logo depois).</div></div>
+        <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Mexa e cubra com chantilly.</div></div>
+        <div class="callout tip">Combina com <b>avelã</b> (gosto de Nutella), <b>gingerbread</b> e <b>caramelo</b>.</div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Dicas do Cartão Monin</div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Chantilly aromatizado:</b> misture o xarope no creme de leite fresco antes de bater (cerca de <b>1 parte de xarope para 10 de creme</b>) — use em cima de mochas e chocolates.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Decoração do copo:</b> passe a borda do copo no xarope e depois no chocolate em pó.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Espuma de leite:</b> o cartão ensina a sacudir leite frio numa garrafa e aquecer — <b>com a lança da Gaggia isso não é necessário</b>, ela faz espuma melhor.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Decoração do cappuccino:</b> use um estêncil (papel recortado) sobre a xícara e polvilhe cacau em pó.</div></div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Variações da Casa</div>
+        <div class="d-body">Receitas extras pensadas para os 5 sabores do kit e para o teu espresso duplo.</div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Caramel Macchiato</div>
+        <div class="d-body">O clássico de cafeteria: baunilha no fundo, caramelo por cima.</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Xarope de baunilha</td><td><b>15ml</b></td></tr>
+          <tr><td>Leite vaporizado</td><td><b>180ml</b></td></tr>
+          <tr><td>Espresso duplo (18g → 36–40g)</td><td><b>1</b></td></tr>
+          <tr><td>Xarope de caramelo</td><td><b>5–10ml, para regar</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Baunilha no fundo do copo.</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Leite vaporizado com espuma.</div></div>
+        <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Espresso devagar por cima (camadas).</div></div>
+        <div class="d-step"><div class="d-step-num">4</div><div class="d-step-text">Regue caramelo em zigue-zague sobre a espuma.</div></div>
+        <div class="callout tip">O xarope é mais líquido que calda de caramelo — o desenho some rápido. Para ficar marcado, use calda de caramelo (molho) por cima.</div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Flat White de Avelã</div>
+        <div class="d-body">Pouco leite, café no comando, avelã de fundo.</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Xarope de avelã</td><td><b>10ml</b></td></tr>
+          <tr><td>Espresso duplo (18g → 36–40g)</td><td><b>1</b></td></tr>
+          <tr><td>Leite (microespuma fina)</td><td><b>~100ml</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Avelã na xícara (150ml).</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Espresso em cima.</div></div>
+        <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Microespuma fina e latte art.</div></div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Gingerbread Latte</div>
+        <div class="d-body">Latte de inverno, com especiarias.</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Xarope gingerbread</td><td><b>20ml</b></td></tr>
+          <tr><td>Espresso duplo (18g → 36–40g)</td><td><b>1</b></td></tr>
+          <tr><td>Leite vaporizado</td><td><b>200ml</b></td></tr>
+          <tr><td>Canela em pó</td><td><b>pitada</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Xarope na caneca.</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Espresso, depois o leite.</div></div>
+        <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Pitada de canela sobre a espuma (ou chantilly + canela).</div></div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Crème Brûlée Latte</div>
+        <div class="d-body">Latte-sobremesa.</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Xarope crème brûlée</td><td><b>20ml</b></td></tr>
+          <tr><td>Espresso duplo (18g → 36–40g)</td><td><b>1</b></td></tr>
+          <tr><td>Leite vaporizado</td><td><b>200ml</b></td></tr>
+          <tr><td>Açúcar mascavo</td><td><b>1 colher de chá (opcional)</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Xarope na caneca, espresso e leite.</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Opcional: polvilhe açúcar mascavo na espuma e queime com maçarico culinário — vira a "casquinha" do crème brûlée.</div></div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Cortado Doce</div>
+        <div class="d-body">O cortado de Valladolid com um toque — só 5ml para não abafar o café.</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Xarope (baunilha ou caramelo)</td><td><b>5ml</b></td></tr>
+          <tr><td>Espresso duplo (18g → 36–40g)</td><td><b>1</b></td></tr>
+          <tr><td>Leite quente</td><td><b>~36–40ml</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Xarope no copinho.</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Espresso, depois leite na mesma quantidade.</div></div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Mocha de Avelã</div>
+        <div class="d-body">Chocolate + café + avelã.</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Xarope de avelã</td><td><b>10ml</b></td></tr>
+          <tr><td>Cacau em pó ou chocolate 70% derretido</td><td><b>1 colher de sopa</b></td></tr>
+          <tr><td>Espresso duplo (18g → 36–40g)</td><td><b>1</b></td></tr>
+          <tr><td>Leite vaporizado</td><td><b>150ml</b></td></tr>
+          <tr><td>Chantilly</td><td><b>opcional</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Cacau + avelã na caneca.</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Espresso em cima e <b>mexa até dissolver</b> o cacau.</div></div>
+        <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Leite vaporizado; chantilly e cacau por cima, se quiser.</div></div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Shaken Espresso de Baunilha</div>
+        <div class="d-body">Espresso batido com gelo — espuma natural e bem refrescante.</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Espresso duplo (18g → 36–40g)</td><td><b>1</b></td></tr>
+          <tr><td>Xarope de baunilha (ou caramelo)</td><td><b>15ml</b></td></tr>
+          <tr><td>Gelo</td><td><b>1 copo</b></td></tr>
+          <tr><td>Leite frio (ou de aveia)</td><td><b>~80ml</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Coqueteleira (ou pote com tampa) com gelo, espresso quente e xarope.</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Bata forte por 15s.</div></div>
+        <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Coe para um copo com gelo e complete com o leite.</div></div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Vanilla Cold Foam (espuma fria)</div>
+        <div class="d-body">Para cobrir cold brew ou iced latte.</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Leite desnatado bem gelado (ou 50% creme de leite)</td><td><b>60ml</b></td></tr>
+          <tr><td>Xarope de baunilha</td><td><b>10ml</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Misture no jarro.</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Bata com mixer de leite, prensa francesa (bombeando o êmbolo) ou num pote sacudindo forte, até ficar espesso.</div></div>
+        <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Despeje por cima da bebida gelada.</div></div>
+        <div class="callout tip">Não use a lança de vapor — a ideia é a espuma ficar <b>fria</b>.</div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Affogato de Caramelo</div>
+        <div class="d-body">Sobremesa rápida.</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Sorvete de creme/baunilha</td><td><b>1 bola</b></td></tr>
+          <tr><td>Xarope de caramelo (ou avelã)</td><td><b>5–10ml</b></td></tr>
+          <tr><td>Espresso duplo (18g → 36–40g)</td><td><b>1</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Bola de sorvete num copo baixo.</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Xarope por cima.</div></div>
+        <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Espresso quente na hora de servir.</div></div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Espresso Martini de Caramelo 🍸</div>
+        <div class="d-body">Para a parte "cocktails" da casa.</div>
+        <table class="d-table">
+          <tr><th>Ingrediente</th><th>Quantidade</th></tr>
+          <tr><td>Vodka</td><td><b>40ml</b></td></tr>
+          <tr><td>Espresso fresco</td><td><b>30–40ml (meia dose do teu duplo)</b></td></tr>
+          <tr><td>Licor de café</td><td><b>15ml</b></td></tr>
+          <tr><td>Xarope de caramelo (ou baunilha)</td><td><b>10ml</b></td></tr>
+          <tr><td>Gelo</td><td><b>coqueteleira cheia</b></td></tr>
+        </table>
+        <div class="d-step"><div class="d-step-num">1</div><div class="d-step-text">Tudo na coqueteleira com bastante gelo.</div></div>
+        <div class="d-step"><div class="d-step-num">2</div><div class="d-step-text">Bata com força por 15–20s (a espuma depende disso).</div></div>
+        <div class="d-step"><div class="d-step-num">3</div><div class="d-step-text">Coe duplo para taça gelada. Decore com 3 grãos de café.</div></div>
+        <div class="callout tip">Espresso <b>fresco</b> é o segredo da espuma. Com avelã fica tipo "Frangelico"; com gingerbread, versão de Natal.</div>
+      </div>
+      <div class="d-section">
+        <div class="d-section-title">Combinações Que Funcionam</div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Baunilha + avelã</b> (meio a meio) — o mais "seguro", agrada a todos.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Caramelo + baunilha</b> — caramel macchiato.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Gingerbread + caramelo</b> — latte de Natal.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Crème brûlée + avelã</b> — sobremesa.</div></div>
+        <div class="d-bullet"><div class="d-bullet-dot">•</div><div class="d-bullet-text"><b>Torras:</b> xaropes doces combinam mais com <b>torras médias e escuras</b> (chocolate, caramelo); em cafés claros e frutados, o xarope tende a brigar com a acidez.</div></div>
       </div>
     `
   },
