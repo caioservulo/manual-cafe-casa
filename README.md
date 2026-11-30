@@ -1,8 +1,18 @@
 # manual-cafe-casa
 
-Manual de barista em uma página (`index.html`) para o setup de casa:
+Manual de barista da **Pausa** em uma página (`index.html`), feito para o celular.
 
-- **Cafeteira:** Gaggia Classic E24 — caldeira única de latão, portafiltro 58mm, OPV ~9 bar, válvula solenoide de 3 vias, sem PID (temperature surfing) e pré-infusão manual pela manopla de vapor.
-- **Moedor:** HiBREW G7 — 48 posições, dosagem por tempo, suporte de portafiltro configurado em 58mm.
+**Setup:** Gaggia Classic E24 (caldeira única de latão, 58mm, OPV ~9 bar, válvula de 3 vias) + moedor HiBREW G7. Dose padrão de 18g com puck screen.
 
-Inclui timers, receitas (dose padrão 18g), checklist diário, calibração, pré-infusão, rotinas de limpeza (backflush e descalcificação) e teoria do café.
+## Organização
+
+| Aba | Conteúdo |
+|---|---|
+| **Preparar** | Fluxo do café do dia: aquecer → moer e montar → surf de temperatura (com contador) → pré-infusão e extração (timer com janela ideal e diagnóstico) → ajustar. Leite e referência rápida |
+| **Receitas** | 21 receitas com filtros: clássicas, com xarope Monin, geladas, sobremesas e cocktails |
+| **Cuidados** | Manutenção com prazos ("Feito hoje" calcula o próximo), checklist do dia e guias de limpeza |
+| **Guia** | Tópicos de máquina, moedor, extração, xaropes e teoria do café |
+
+A busca no topo encontra qualquer termo em todo o manual. Os registros de manutenção e do checklist ficam salvos só no navegador do aparelho.
+
+Ícones: [Lucide](https://lucide.dev) v1.70.0 (licença ISC), embutidos na página.
