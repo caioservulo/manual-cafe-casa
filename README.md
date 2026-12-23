@@ -2,7 +2,7 @@
 
 Manual de barista da **Pausa** em uma página (`index.html`), feito para o celular.
 
-**Setup:** Gaggia Classic E24 (caldeira única de latão, 58mm, OPV ~9 bar, válvula de 3 vias) + moedor HiBREW G7. Dose padrão de 18g com puck screen.
+**Setup:** Gaggia Classic E24 (caldeira única de latão, 58mm, OPV ~9 bar, válvula de 3 vias) + moedor Starseeker E55 Pro (stepless, single dose). Dose padrão de 18g com puck screen.
 
 ## Organização
 
